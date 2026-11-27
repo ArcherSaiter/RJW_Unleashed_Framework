@@ -3,13 +3,20 @@
     <name>RJW_Unleashed_Framework</name>
     <author>ArcherSaiter</author>
     <packageId>rjw.unleashed.framework</packageId>
-    <modVersion>1.31</modVersion>
+    <modVersion>1.4</modVersion>
     <url>https://github.com/ArcherSaiter/RJW_Unleashed_Framework</url>
     <supportedVersions>
         <li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
     </supportedVersions>
     <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
         <li>
             <packageId>rim.job.world</packageId>
             <displayName>RimJobWorld</displayName>
@@ -17,6 +24,7 @@
         </li>
     </modDependencies>
     <loadAfter>
+        <li>brrainz.harmony</li>
         <li>Ludeon.RimWorld</li>
         <li>Ludeon.RimWorld.Royalty</li>
         <li>Ludeon.RimWorld.Ideology</li>
