@@ -1,3 +1,0 @@
-C:\Users\Archer\Desktop\RJW_Unleashed_Framework\obj\Release\RJW_Unleashed_Framework.csproj.AssemblyReference.cache
-C:\Users\Archer\Desktop\RJW_Unleashed_Framework\obj\Release\RJW_Unleashed_Framework.csproj.CoreCompileInputs.cache
-C:\Users\Archer\Desktop\RJW_Unleashed_Framework\obj\Release\RJW_Unleashed_Framework.dll
