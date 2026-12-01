@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+	<InteractionDef ParentName="RJW_InteractionDefBaseSex">
+		<defName>Nipple_Fuck</defName>
+		<label>nipplefuck</label>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->Fucked [RECIPIENT_nameDef]'s nipple.</li>
+			</rulesStrings>
+		</logRulesInitiator>
+		<logRulesRecipient>
+			<rulesStrings>
+				<li>r_logentry->Was fucked into nipples by [INITIATOR_nameDef].</li>
+			</rulesStrings>
+		</logRulesRecipient>
+		<modExtensions>
+			<li Class="rjw.InteractionExtension">
+				<RMBLabel>NippleFuck</RMBLabel>
+				<rjwSextype>NippleFuck</rjwSextype>
+				<rulepack_defs>
+					<li>NippleFuckRP</li>
+				</rulepack_defs>
+			</li>
+			<li Class="rjw.Modules.Interactions.DefModExtensions.InteractionSelectorExtension">
+				<customRequirementHandler>NippleFuck_CustomRequirementHandler</customRequirementHandler>
+				<tags>
+					<li>Whoring</li>
+					<li>Consensual</li>
+				</tags>
+				<dominantRequirement>
+					<tags>
+						<li>CanPenetrate</li>
+					</tags>
+				</dominantRequirement>
+				<submissiveRequirement>
+					<mouthORbeak>true</mouthORbeak>
+				</submissiveRequirement>
+			</li>
+		</modExtensions>
+	</InteractionDef>
+</Defs>

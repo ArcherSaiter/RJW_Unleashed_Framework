@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<RJW_Unleashed_Framework.SourceToEffectLinkDef>
+		<defName>Rjw_Links</defName>
+		<logList>true</logList> <!-- logs as warning on startup -->
+		<Data>
+			<sourceType>ThingDef</sourceType>
+			<sourceName>AphrodisiacFruit</sourceName>
+			<effectType>HediffDef</effectType>
+			<effectName>AphrodisiacFruitEffect</effectName>
+			<listType></listType>
+		</Data>
+	</RJW_Unleashed_Framework.SourceToEffectLinkDef>
+</Defs>

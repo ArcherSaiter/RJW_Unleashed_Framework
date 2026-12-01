@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RJW\\RJW_Unleashed_Framework\\Source\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBCF0F0D-EEF9-4B01-97BE-3D0C799C3227}|RJW_Unleashed_Framework.csproj|e:\\rjw\\rjw_unleashed_framework\\source\\rjw_unleashed_framework.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{EBCF0F0D-EEF9-4B01-97BE-3D0C799C3227}|RJW_Unleashed_Framework.csproj|solutionrelative:rjw_unleashed_framework.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RJW_Unleashed_Framework",
+              "DocumentMoniker": "E:\\RJW\\RJW_Unleashed_Framework\\Source\\RJW_Unleashed_Framework.csproj",
+              "RelativeDocumentMoniker": "RJW_Unleashed_Framework.csproj",
+              "ToolTip": "E:\\RJW\\RJW_Unleashed_Framework\\Source\\RJW_Unleashed_Framework.csproj",
+              "RelativeToolTip": "RJW_Unleashed_Framework.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T22:28:48.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
